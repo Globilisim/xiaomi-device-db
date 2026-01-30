@@ -1,6 +1,7 @@
 {
   "lastUpdated": "2026-01-30",
   "devices": [
+    {"codename": "heat", "model": "Redmi Note 12", "brand": "Redmi", "region": "Global", "marketName": "Redmi Note 12 5G"}
     {"codename": "cmi", "model": "Mi 10 Pro", "brand": "Mi", "region": "Global", "marketName": "Mi 10 Pro"},
     {"codename": "umi", "model": "Mi 10", "brand": "Mi", "region": "Global", "marketName": "Mi 10"},
     {"codename": "cas", "model": "Mi 10 Ultra", "brand": "Mi", "region": "CN", "marketName": "Mi 10 Ultra"},
@@ -120,4 +121,5 @@
     {"codename": "nabu", "model": "Xiaomi Pad 5", "brand": "Mi", "region": "Global", "marketName": "Xiaomi Pad 5"},
     {"codename": "enuma", "model": "Xiaomi Pad 5 Pro", "brand": "Mi", "region": "CN", "marketName": "Xiaomi Pad 5 Pro"}
   ]
+
 }
